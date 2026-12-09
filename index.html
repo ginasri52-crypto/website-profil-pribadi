@@ -5,8 +5,22 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/darkmode-js@1.5.7/lib/darkmode-js.min.js"></script>
+        <script>
+        function addDarkmodeWidget() {
+            new Darkmode().showWidget();
+        }
+        window.addEventListener('load', addDarkmodeWidget);
+        </script>
+
     </head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
     <style>
         body {
             margin: 0 auto;
@@ -16,7 +30,7 @@
             font-family: 'roboto' sans-serif;
             font-size: 12pt;
             color: black;
-            background-color: whitesmoke;
+            background-color: #d9f0ff;
         }
         @media only screen and (max-width: 576px) {
             body {
@@ -33,7 +47,6 @@
                 font-size: 12pt;
             }
         }
-        
         .kepala {
             background-color: #81d4fa;
             text-align: center;
@@ -66,11 +79,14 @@
 
         .samping {
             width: 30%;
-            background-color: #81d4fa;
-            padding: 20px;
             box-sizing: border-box;
+            background-color: white;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 10px;
+            border: 1px solid #80cfff;
             float: left;
-            min-height: 500px;
+            min-height: 300px;
         }
 
         .samping .profil {
@@ -86,12 +102,15 @@
         }
 
         .tengah {
-            width: 70%;
-            background-color: #b3e5fa;
-            padding: 20px;
+            width: 65%;
             box-sizing: border-box;
+            background-color: white;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 10px;
+            border: 1px solid #80cfff;
             float: left;
-            min-height: 500px;
+            min-height: 400px;
         }
 
         .kaki {
@@ -125,6 +144,14 @@
             width: 30%;
         }
 
+        html {
+            background-color: #d9f0ff;
+        }
+
+        body {
+            background-color: #d9f0ff;
+        }
+
     </style>
     <body>
         <div class="kepala">
@@ -139,13 +166,13 @@
             </ul>
         </div>
 
-        <div class="samping">
+        <div data-aos="fade-right" class="samping">
             <h3>Tentang Gina</h3>
             <img src="Gina.jpeg" class="profil">
             <p>Hallo perkenalkan nama saya Gina Sri Nurpadilah, umur saya 19 tahun, saat ini saya sedang menempuh Pendidikan di perguruan tinggi, Universitas Muhammadiyah Kuningan.</p>
         </div>
 
-        <div class="tengah">
+        <div data-aos="fade-up-left" class="tengah">
             <h3>Konten</h3>
             <p><b>Profil</b></p>
                 <table>
@@ -177,5 +204,10 @@
         <div class="kaki">
             <h3 class="footer-text">Gina Sri Nurpadilah</h3>
         </div>
+
+    <script>
+      AOS.init();
+    </script>
+
     </body>
 </html>
